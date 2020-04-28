@@ -3,7 +3,7 @@ Code Freeze: Sunday, May 10th
 Akeem Shane - Team Lead  
 Christopher Stone - Team's Steward  
 Ivan Pirsl - Scrum Master  
-Brianna James - Assistant Scrum Master  
+Breanna James - Assistant Scrum Master  
   
 ## CORE
 * Conduct a panel and submit a new panel entry  
