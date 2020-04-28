@@ -1,4 +1,5 @@
 Welcome to the panelforce-organization-xiii wiki!
+Code Freeze: Sunday, May 10th  
 Akeem Shane - Team Lead  
 Christopher Stone - Team's Steward  
 Ivan Pirsl - Scrum Master  
@@ -19,3 +20,7 @@ https://docs.google.com/spreadsheets/d/1xH5CkvP5sg9OuVyS_VAeH_IbmTaTfDnmlMClcMYm
 ## Build a new Curriculum with associated scoring matrix.  
 
 ## UI Mockups for each view in the application  
+  
+  
+  
+No UI flows, process automation kept to a minimum where it can be handled in aura components (reverse of best practice)  
