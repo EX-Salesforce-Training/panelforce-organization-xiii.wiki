@@ -16,6 +16,6 @@ https://docs.google.com/spreadsheets/d/1xH5CkvP5sg9OuVyS_VAeH_IbmTaTfDnmlMClcMYm
   
 ## Filter panel results by name.  
 
-# Build a new Curriculum with associated scoring matrix.  
+## Build a new Curriculum with associated scoring matrix.  
 
 ## UI Mockups for each view in the application  
