@@ -1,7 +1,7 @@
 Welcome to the panelforce-organization-xiii wiki!
 Code Freeze: Sunday, May 10th  
 Akeem Shane - Team Lead  
-Christopher Stone - Team's Steward  
+Sean Okunseri - Team's Steward  
 Ivan Pirsl - Scrum Master  
 Breanna James - Assistant Scrum Master  
   
