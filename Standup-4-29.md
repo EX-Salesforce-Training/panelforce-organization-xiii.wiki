@@ -1,5 +1,5 @@
 Application Wireframe MISSION COMPLETE  
-Breanna, Ying, Sean 
+Breanna, Ying, Sean  
 Concerning the mockups, I would also like to see how your batch envisions implementing each requirement in the Asana board. Without having access to a client and server, I should be able to understand the intended flow of the application. In the current state of the Mockups I am unable to.  
   
 Entity Relationship Diagram MISSION COMPLETE  
