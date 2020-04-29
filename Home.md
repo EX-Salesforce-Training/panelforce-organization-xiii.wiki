@@ -19,7 +19,7 @@ Breanna James - Assistant Scrum Master
 
 ###Total  
 416 man-hours  
-35 hours per person  
+41.6 hours per person  
   
 ### Comments
 * No UI flows
