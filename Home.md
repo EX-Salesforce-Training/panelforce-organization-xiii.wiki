@@ -4,6 +4,7 @@ Akeem Shane - Team Lead
 Sean Okunseri - Team's Steward  
 Ivan Pirsl - Scrum Master  
 Breanna James - Assistant Scrum Master  
+Matthew Trovillo - Test Monkey  
   
 ## CORE  
 * Conduct a panel and submit a new panel entry 21 (104 man-hours)
