@@ -24,7 +24,7 @@ _____________________
 
 The JavaScript controller provides functionality for all buttons through their respective methods. 
 
-Buttons of note:
+Buttons of note:  
     1. The "+" button adds new input fields to the curriculum component every time it is clicked. 
         - These input fields create temporary topic sObjects that store their respective "max score" and name fields. 
           Once the list of objects are populated, the "max scores" and name fields are referenced and converted into a comma seperated string. 
